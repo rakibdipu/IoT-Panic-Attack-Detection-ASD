@@ -21,7 +21,7 @@
 | Field | Detail |
 |:---|:---|
 | **Title** | Lightweight IoT-Driven Panic Attack Detection and Caregiver Alert System for Autism Spectrum Disorder |
-| **Authors** | **MD Rakib Hassan Dipu** (First Author), et al. |
+| **Authors** | **MD Rakib Hassan Dipu** (First Author), **Aar Raisatunnesa Hridika** (Co-Author), et al. |
 | **Conference** | IEEE 4th RAAICON 2025, MIST, Dhaka, Bangladesh |
 | **Publisher** | IEEE |
 | **Status** | ✅ Published & Indexed on IEEE Xplore |
@@ -171,11 +171,14 @@ IoT-Panic-Attack-Detection-ASD/
 
 ---
 
-## 👤 Author
+## 👥 Authors
 
 **MD Rakib Hassan Dipu** (First Author)  
 B.Sc. in IoT and Robotics Engineering, University of Frontier Technology, Bangladesh (UFTB)  
 Email: [rakibdipu007@gmail.com](mailto:rakibdipu007@gmail.com) · Portfolio: [rakibdipu.github.io](https://rakibdipu.github.io) · LinkedIn: [rakibhassandipu](https://linkedin.com/in/rakibhassandipu)
+
+**Aar Raisatunnesa Hridika** (Co-Author)  
+GitHub: [@aar-raisatunnesa-hridika](https://github.com/aar-raisatunnesa-hridika)
 
 ---
 
