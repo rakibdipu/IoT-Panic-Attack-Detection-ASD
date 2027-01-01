@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this research or repository, please cite the IEEE RAAICON 2025 paper below."
+title: "Lightweight IoT-Driven Panic Attack Detection and Caregiver Alert System for Autism Spectrum Disorder"
+authors:
+  - family-names: "Dipu"
+    given-names: "MD Rakib Hassan"
+  - family-names: "Hridika"
+    given-names: "Aar Raisatunnesa"
+type: conference-paper
+conference:
+  name: "2025 IEEE 4th International Conference on Robotics, Automation, Artificial Intelligence, and Internet-of-Things (RAAICON)"
+  city: "Dhaka"
+  country: "BD"
+year: 2025
+publisher:
+  name: "IEEE"
+url: "https://ieeexplore.ieee.org/document/11502258"
+repository-code: "https://github.com/rakibdipu/IoT-Panic-Attack-Detection-ASD"
+license: "MIT"
